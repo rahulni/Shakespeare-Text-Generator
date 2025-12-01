@@ -2,14 +2,14 @@
 
 A GPT-2 based language model trained on William Shakespeare's complete works to generate text in authentic Shakespearean style. This project demonstrates the power of transformer models for creative text generation.
 
-![Shakespeare Text Generator App](C:/Users/uniya/.gemini/antigravity/brain/461cbc34-99c6-42f0-82cd-a8a62eafcb32/uploaded_image_1764613681655.png)
+![Shakespeare Text Generator App](app_screenshot.png)
 
 ## 🌟 Live Demo
 
 Try the live application on Hugging Face Spaces:
 **[Shakespeare Text Generator](https://huggingface.co/spaces/Rahul2020/Shakespeare_Text_Generator)**
 
-![HuggingFace App Interface](C:/Users/uniya/.gemini/antigravity/brain/461cbc34-99c6-42f0-82cd-a8a62eafcb32/huggingface_page_1764613773827.png)
+![HuggingFace App Interface](huggingface_app_screenshot.png)
 
 ## 📋 Overview
 
